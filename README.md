@@ -1,8 +1,6 @@
 ## 🚀 Live Project
 
-**Live Dashboard:** [Click Here to Open Credit Card Fraud Detection App](-Streamlit-App-URL)
-## 📌 Project Overview
-
+[Open Credit Card Fraud Detection Dashboard](तुमची-Streamlit-Cloud-URL)
 A Machine Learning based application to detect potentially fraudulent credit card transactions using Random Forest Classification.
 # 💳 Credit Card Fraud Detection
 
