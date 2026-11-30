@@ -1,3 +1,12 @@
+## 🚀 Live Dashboard
+
+**Try the live application here:**
+
+[Credit Card Fraud Detection – Live App](https://credit-card-fraud-detection-3mjbfqgbpytxd33jyynrj7.streamlit.app/)
+
+## 📌 Project Overview
+
+A Machine Learning based application to detect potentially fraudulent credit card transactions using Random Forest Classification.
 # 💳 Credit Card Fraud Detection
 
 ## Machine Learning Based Fraud Detection System
