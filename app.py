@@ -1,6 +1,7 @@
 
 import streamlit as st
 import pandas as pd
+from sklearn.datasets import fetch_openml
 import joblib
 import plotly.express as px
 import os
@@ -36,10 +37,19 @@ page = st.sidebar.radio(
 if page == "Dashboard":
 
     st.header("Transaction Analysis")
+    os.makedirs("data", exist_ok=True)
 
     if not os.path.exists("data/creditcard.csv"):
-        st.error("Dataset not found!")
-        st.stop()
+        with st.spinner("Downloading Credit Card Dataset..."):
+            data = fetch_openml(
+                "creditcard",
+                version=1,
+                as_frame=True
+            )
+
+            df = data.frame
+            df["Class"] = df["Class"].astype(int)
+            df.to_csv("data/creditcard.csv", index=False)
 
     df = pd.read_csv("data/creditcard.csv")
 
