@@ -116,6 +116,11 @@ Model Evaluation:
 
 The application provides transaction analysis, fraud prediction, CSV upload and SQL database storage.
 
+## 🎯 Project Objective
+
+To develop a Machine Learning based system that helps identify potentially fraudulent credit card transactions and demonstrates practical skills in Python, SQL, Machine Learning and Data Analytics.
+
+
 ## 👨‍💻 Author
 
 **Pranav Pradip Mane**
@@ -123,10 +128,6 @@ The application provides transaction analysis, fraud prediction, CSV upload and 
 **GitHub:** [pranavmane664](https://github.com/pranavmane664)
 
 BCA Graduate | Python | SQL | Data Analytics | Machine Learning
-
-## 🎯 Project Objective
-
-To develop a Machine Learning based system that helps identify potentially fraudulent credit card transactions and demonstrates practical skills in Python, SQL, Machine Learning and Data Analytics.
 
 ---
 
