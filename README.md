@@ -120,7 +120,9 @@ The application provides transaction analysis, fraud prediction, CSV upload and 
 
 **Pranav Pradip Mane**
 
-GitHub: [pranavmane664](https://github.com/pranavmane664)
+**GitHub:** [pranavmane664](https://github.com/pranavmane664)
+
+BCA Graduate | Python | SQL | Data Analytics | Machine Learning
 
 ## 🎯 Project Objective
 
